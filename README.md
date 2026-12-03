@@ -103,4 +103,11 @@ $$\text{RMSE} = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i - \hat{y}_i)^2}$$
 
 ## 🛠️ Environment & Setup
 To replicate these workflows and run the Jupyter Notebooks locally, ensure you have Python installed and run the following commands:
-# Clone the repository git clone https://github.com/kennethuchegbu22-GOD/Kahunda.git # Navigate into the project folder cd Kahunda # Install the required data science and ML dependencies pip install -r requirements.txt
+# Clone the repository
+git clone [https://github.com/kennethuchegbu22-GOD/Kahunda.git](https://github.com/kennethuchegbu22-GOD/Kahunda.git)
+
+# Navigate into the project folder
+cd Kahunda
+
+# Install the required data science and ML dependencies
+pip install -r requirements.txt
