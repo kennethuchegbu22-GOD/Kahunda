@@ -4,7 +4,7 @@ Welcome to the Kahunda repository. This repository showcases end-to-end predicti
 
 ## 🛠️ Tech stack & Tools
 - *Language:* Python
-- *ML Libraries:* Scikit-Learn, Pandas, Numpy, XGBoost
+- *ML Libraries:* Scikit-Learn (Linear Regression, Decision Trees, Random Forest), XGBoost, Pandas, NumPy
 - *Visualization:* Matplotlib, Seaborn
 - *Environment:* Google Colab/ Jupyter Notebooks
 
@@ -27,7 +27,7 @@ This project was based on the popular Kaggle competition with the objective of p
 I evaluated three distinct models: *Linear Regression* , *Decision Trees* , and *Random Forest* . Random Forest emerged as the optimal architecture by effectively mitigating overfitting between training and validation sets. As a practitioner four months into machine learning, I referenced top community submissions and utilized Gemini as an educational guide. My final submission yielded a *Private Leaderboard RMSPE of 0.1337* , placing in the top ~1,900 range.
 
 ## Evaluation Metric
-RMSPE = 1 𝑛 ∑ 𝑖 = 1 𝑛 ( 𝑦 𝑖 − 𝑦 ^ 𝑖 𝑦 𝑖 ) 2
+$$\text{RMSPE} = \sqrt{\frac{1}{n}\sum_{i=1}^{n}\left(\frac{y_i - \hat{y}_i}{y_i}\right)^2}$$
 
 ## Methodology
 ## 1. Data Preprocessing
